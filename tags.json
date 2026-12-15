@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "junkz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Lo-fi",
+  "tags": ["compressor", "vibrato", "chorus", "lo-fi", "pedal-style", "analog", "circuit-bent"],
+  "clap": ["audio-effect", "compressor", "chorus", "stereo"],
+  "vst3": "Fx|Modulation"
+}

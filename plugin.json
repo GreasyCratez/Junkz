@@ -1,0 +1,28 @@
+{
+  "name": "Junkz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Jnkz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "JUNKZ",
+  "knobs": [
+    { "parameter": 2, "label": "Comp" },
+    { "parameter": 3, "label": "Speed" },
+    { "parameter": 9, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Depth" },
+    { "parameter": 1, "label": "Tone" },
+    { "parameter": 5, "label": "Wave" }
+  ],
+  "file32": "VST/junkz-arm32.so",
+  "file64": "VST/junkz-arm64.so",
+  "description": "A bright, spanky compressor blended into a smashed warbling vibrato. Full left is clear compression, full right is lo-fi vibrato, and the middle is the chorus. Tone darkens only the vibrato. Triangle is the classic setting. Modelled on that real-time lo-fi compressor pedal, with Width, Mix and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

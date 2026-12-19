@@ -1,5 +1,7 @@
 # Junkz
 
+![Junkz](docs/screenshots/junkz.png)
+
 A bright compressor blended into a smashed, warbling vibrato for Akai MPC standalones. **Comp** is the blend: full
 left is clear, spanky compression, full right is the lo-fi vibrato, and the middle is the chorus. **Tone** darkens
 only the vibrato. Triangle is the classic setting. Modelled on that real-time lo-fi compressor pedal (a GreasyCratez

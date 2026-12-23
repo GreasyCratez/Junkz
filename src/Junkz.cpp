@@ -104,7 +104,7 @@ private:
         i.name = "Junkz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('J', 'n', 'k', 'z');
-        i.version = 1000;
+        i.version = 3000;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;

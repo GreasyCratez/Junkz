@@ -53,6 +53,20 @@ in -> Input trim
 
 ## Face
 
+**Repaint 0.3.0 (2026-12-22), user: "make junkz look more like its inspo".** What was wrong in 0.2.0 and what changed:
+
+| Part | Real pedal | 0.2.0 | 0.3.0 |
+|---|---|---|---|
+| Name | thin flared letters either side of the neck, the name on the plaque | one fat bubble word across everything | WARM / LOFI in flared poster letters, JUNKZ on the plaque |
+| Horn | tan petals sinking into a wide black throat, rounded pads on the front lip | copper petals, a record in the throat | twelve seams, the light swallowed round the lamp, five pads on the lip |
+| Cabinet | dark carved wood, ogee foot, bead columns | light flat boxes | stepped mahogany mouldings, beads, crank with a black handle |
+| Labels | hand script round the knobs' sides and tops, arrows for comp / lo-fi | a brush font under the knobs | our own script on the same arcs as the real one |
+| Deck | (ours) | a flat maroon panel with 2D knobs | a 3D mahogany cabinet with enamel fields and a brass plate |
+
+Files: `tools/gramophone.py` (art), `tools/lettering.py` (both alphabets), `tools/face3d.py` (scene), `tools/stomp3d/` (kit).
+The reference photo was looked at, never traced or shipped. "WARM LOFI" is our wording; the maker's product name is not used.
+The notes below describe the earlier faces; `face_geom.py`, `face_paint.py` and `render_pedal.py` are gone (git has them).
+
 **3D plate 0.2.0 (2026-12-14), user: "pretty ugly ... make it look more realistic ... 3d like we did with swellz and
 goldz".** The pedal is now a rendered object, the way Swellz is.
 

@@ -8,7 +8,7 @@ only the vibrato. Triangle is the classic setting. Modelled on that real-time lo
 recreation: our own code, no brand, logo or text of the original anywhere in the plugin). Plus Width, Mix, and a
 circuit-bent BENT page.
 
-- uid `Jnkz`, version 0.2.0, effect (stereo in / stereo out), BENT rev GC-78 (lacquer-red board, a gramophone in the copper).
+- uid `Jnkz`, version 0.3.0, effect (stereo in / stereo out), BENT rev GC-78 (lacquer-red board, a gramophone in the copper).
 - Needs MPC OS 3.10.1 or later, with External plugins enabled on the MPC (Preferences > Enhancements (Beta) > Enable
   Enhancements and External Plugin Support).
 - Also runs on the **MPC Sample** as Knob FX (firmware v1.4.0 or later; MIDI Config > Dev Enhancements (Beta), then
@@ -68,24 +68,24 @@ Wave. Program 0 is an engaged pedal. Volume is not on a Sample knob (the host nu
 
 ## Look
 
-0.2.0 (2026-12-14) shows the pedal as a 3D object, after the user asked for a more realistic skin. The left of the
-PEDAL page is a path-traced picture of our own model: a red enamel box, five tall black scalloped knobs, a chrome
-footswitch and wave toggle, side jacks, and the repainted gramophone face under a clear coat (a copper petal horn whose
-throat is a 45 with the jewel LED in it, JUNKZ in our own poster lettering, a gramophone cabinet with a 45 RPM plaque).
-The knob pointers, the toggle, the LED and the footswitch on the pedal are live. To the right, a control deck holds the
-same controls in four Q-Link columns with their names and values, and a card of five settings. Skin only: parameters,
-the Q-Link map and the BENT page are unchanged (Q-Links.json is byte-identical to 0.1.1).
+0.3.0 (2026-12-22) repaints the pedal to sit much closer to the one that inspired it. The PEDAL page is one 3D scene on
+a wooden desk: the red enamel box with tall black scalloped knobs, and a gramophone drawn in ink and coloured pencil
+with a deep fluted horn round the red lamp, tall flared letters either side of its neck and JUNKZ on the cabinet's
+plaque. The hand script round the knobs and the poster letters are our own drawings, not fonts. To the right, a
+mahogany control deck holds the same controls in four Q-Link columns with names and live values, and a brass plate of
+five settings. Every knob, toggle, lamp and switch on both is live. Skin only: sound, parameters and the BENT page are
+unchanged, and Q-Links.json is byte-identical to 0.2.0.
 
-The plate is baked once with Blender (`tools/face_paint.py`, then `blender -b -P tools/render_pedal.py`) and checked
-in under `tools/chassis/`; the normal build needs only Pillow and numpy.
+The artwork is `tools/gramophone.py` and `tools/lettering.py`, the page `tools/face3d.py`. It is baked once with Blender
+(`python tools/stomp3d/bake.py`) and checked in under `tools/chassis/`; the normal build needs only Pillow and numpy.
 
 ## Status
 
-0.2.0 is a skin-only change, built and tested offline (build clean, validator 0 errors 0 warnings, host_sim PASS,
-desktop editor snapshot checked). Tested on an MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-14. Not run on an MPC Sample.
+0.3.0 is a skin-only change. It is tested on an MPC Key 61 (MPC OS 3.11), 2026-12-22. Not run on an MPC Sample.
 
 ## Changes
 
+- 0.3.0: the face repainted closer to its inspiration, a new 3D control deck. Sound, parameters and Q-Link map unchanged.
 - 0.2.0: new 3D pedal skin. Sound, parameters and Q-Link map unchanged.
 - 0.1.x: first builds.
 
